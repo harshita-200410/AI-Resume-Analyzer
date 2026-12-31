@@ -1,0 +1,25 @@
+# To create an API
+
+1. Route create karta hai
+   
+   Decide karta hai ki API ka URL kya hoga aur method GET, POST, PUT ya DELETE kya hoga.
+
+2. Router banata hai
+   
+   express.Router() se related endpoints organize karta hai.
+
+3. Controller banata hai
+   
+   Actual business logic likhta hai, jaise user register karna ya Gemini se report generate karwana.
+
+4. Model / Database use karta hai
+   
+   Zaroorat ke according MongoDB se data read ya save karta hai.
+
+5. Response send karta hai
+   
+   res.json() se frontend ko result bhejta hai.
+   
+6. API test karta hai
+   
+   Postman ya frontend se request bhejkar check karta hai ki API sahi chal rahi hai ya nahi.
