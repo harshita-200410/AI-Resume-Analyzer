@@ -7,8 +7,9 @@ async function connectToDB() {
         console.log("connected to Database")
     }
     catch(err){
-        console.log(err);
+        console.log("Database connection failed:", err);
+        throw err;
     }
 }
 
-module.exports = connectToDB
+module.exports = connectToDB;
